@@ -52,7 +52,7 @@ Volume-Based Indicators:
         prompt = ChatPromptTemplate.from_messages(
             [
                 (
-                    "system",
+                    "user",
                     "You are a helpful AI assistant, collaborating with other assistants."
                     " Use the provided tools to progress towards answering the question."
                     " If you are unable to fully answer, that's OK; another assistant with different tools"

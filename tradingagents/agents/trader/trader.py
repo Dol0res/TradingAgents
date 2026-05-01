@@ -24,7 +24,7 @@ def create_trader(llm):
 
         messages = [
             {
-                "role": "system",
+                "role": "user",
                 "content": (
                     "You are a trading agent analyzing market data to make investment decisions. "
                     "Based on your analysis, provide a specific recommendation to buy, sell, or hold. "

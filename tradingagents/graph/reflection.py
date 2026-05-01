@@ -40,7 +40,7 @@ class Reflector:
         synthesises all analyst insights, so no separate market context is needed.
         """
         messages = [
-            ("system", self.log_reflection_prompt),
+            ("user", self.log_reflection_prompt),
             (
                 "human",
                 (
